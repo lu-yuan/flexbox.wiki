@@ -14,3 +14,20 @@ flexbox布局模式为布局、对齐、容器内的子项提供了更加高效�
 *   可以使子元素们沿着主轴方向上或沿着侧轴方向上进行对齐
 *   可以动态的沿着主轴方向 伸缩子集的尺寸，于此同时保证父级侧轴方向上的尺寸
 
+**属性：**
+*   display:flex
+*   flex-direction
+*   flex-wrap
+*   justify-content
+*   align-items
+*   align-content
+*   flex-grow
+*   flex-shrink
+*   flex-basis
+*   flex: 1 1 0/auto
+*   margin: auto
+
+**DEMO：**
+*   基本使用，各个属性的介绍使用
+*   垂直居中的使用
+*   页面里的使用
